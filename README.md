@@ -1,7 +1,7 @@
-# Hello, I'm Ferran Coll 👨🏻‍💻 🇺🇸
-### Full-Stack Developer and Blockchain Enthusiast 🚀
+# Hello, I'm David Galtés 👨🏻‍💻 🇺🇸
+### Full-Stack Developer 🚀
 
-![https://github.com/Ferran226](FerranCodeIngles.png)
+[https://github.com/dadigal]
 
 Hello! I'm David Galtés, a passionate aspiring Full-Stack developer. This is my space where I share my journey in the world of web development.
 
@@ -54,7 +54,7 @@ I hope you enjoy exploring my repository! Thanks for visiting! 👋
 # Hola, mi nombre es David Galtés 👨🏻‍💻 🇪🇸
 ### Desarrollador Full-Stack 🚀
 
-![https://github.com/dadigal]
+[https://github.com/dadigal]
 
 ¡Hola! Soy David Galtés, un apasionado aprendiz de desarrollo Full-Stack. Este es mi espacio donde comparto mi viaje en el mundo del desarrollo web.
 
@@ -102,6 +102,9 @@ Si tienes preguntas, sugerencias o simplemente quieres charlar sobre desarrollo 
 <br>
 
 ¡Espero que disfrutes explorando mi repositorio! ¡Gracias por visitar! 👋
+
+
+
 
 
 
